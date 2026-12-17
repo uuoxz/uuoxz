@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "login": "uuoxz",
+  "seed": "#4285F4",
+  "seedFromAvatar": true,
+  "scheme": "monochrome",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Привет, я",
+    "name": "",
+    "subtitle": "Разрабатываю приложения для Android",
+    "typing": true,
+    "avatarShape": "cookie",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Azerbaijan"
+      },
+      {
+        "icon": "code",
+        "label": "Kotlin · Java · JavaScript · Python"
+      }
+    ]
+  },
+  "about": {
+    "title": "Обо мне",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Android-разработчик"
+      },
+      {
+        "icon": "code",
+        "label": "Kotlin, Jetpack Compose и JavaScript"
+      },
+      {
+        "icon": "palette",
+        "label": "Люблю Material Design"
+      },
+      {
+        "icon": "terminal",
+        "label": "debian user btw"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Стек",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:kotlin",
+            "label": "kotlin "
+          },
+          {
+            "icon": "brand:openjdk",
+            "label": "Java"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Android SDK,"
+          },
+          {
+            "icon": "brand:gradle",
+            "label": "Gradle"
+          },
+          {
+            "icon": "brand:github",
+            "label": "Git"
+          },
+          {
+            "icon": "terminal",
+            "label": "Termux"
+          },
+          {
+            "icon": "brand:debian",
+            "label": "Debian"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [
+      "Scriptable",
+      "Weblnspector"
+    ],
+    "overrides": {
+      "Weblnspector": {
+        "icon": "language",
+        "shape": "cookie"
+      },
+      "Scriptable": {
+        "shape": "cookie"
+      }
+    },
+    "empty": "Описания пока нет.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "Активность на GitHub",
+    "stars": "Звёзд получено",
+    "contributions": "Вкладов за год",
+    "repos": "Публичных репо",
+    "followers": "Подписчиков",
+    "calendar": "Последние 21 день",
+    "weekdays": "ВПВСЧПС",
+    "languages": "Языки в моих репозиториях",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Серия",
+    "current": "Текущая серия",
+    "longest": "Рекорд за год",
+    "days": "дн."
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/uuoxz"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/dezomarfinov"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/uuoxzchan"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "Мой сайт",
+        "url": "https://uuoxz.vercel.app/",
+        "style": "tonal"
+      },
+      {
+        "icon": "book_2",
+        "label": "Все репозитории",
+        "url": "",
+        "style": "tonal"
+      }
+    ],
+    "card": true
+  }
+}
